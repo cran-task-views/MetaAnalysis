@@ -24,7 +24,6 @@ Where summary statistics are not available, a meta-analysis of significance leve
 - `r pkg("metacor")` calculates effect sizes in pre-post studies and imputes missing variances and correlations.
 - `r pkg("metavcov")` computes the variance-covariance matrix for multivariate meta-analysis when correlations between outcomes can be provided but not between treatment effects.
 - `r pkg("clubSandwich")` and `r pkg("metafor")` provide functions to impute variance-covariance matrix for multivariate meta-analysis.
-- `r pkg("metafuse")` uses a fused lasso to merge covariate estimates across a number of independent datasets.
 - `r pkg("metapower")` provides power analysis for meta-analysis and meta-regression. `r pkg("POMADE")` does the same for the overall average effect size in a meta-analysis of dependent effect sizes.
 - `r pkg("PRISMA2020")` produces an interactive flow diagram that conforms to PRISMA 2020 version.
 - `r pkg("reappraised")` provides tools for checking the integrity of groups of trials.
